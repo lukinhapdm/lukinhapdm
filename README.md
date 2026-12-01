@@ -190,8 +190,20 @@ Development of the graphical interface in Python for the sales management softwa
 
 <br>
 
+# 📊 GitHub Stats
+
+<!-- GITHUB STATS AND TOP LANGUAGES CARDS -->
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lukinhapdm&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0A0A0F&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9&hide_border=true&border_radius=10"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lukinhapdm&layout=compact&langs_count=8&bg_color=0A0A0F&title_color=22D3EE&icon_color=8B5CF6&text_color=C9D1D9&hide_border=true&border_radius=10"/>
+</p>
+
+<!-- CONTRIBUTION STREAK CARD -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lukinhapdm&background=0A0A0F&border=0A0A0F&ring=8B5CF6&fire=22D3EE&currStreakNum=22D3EE&sideNums=22D3EE&currStreakLabel=8B5CF6&sideLabels=C9D1D9&dates=8B949E&stroke=21262D&border_radius=10"/>
+</p>
+
 <!-- SNAKE CONTRIBUTION GRAPH -->
-### 🐍 My Contributions
 
 <div align="center">
   <picture>
@@ -233,3 +245,6 @@ Development of the graphical interface in Python for the sales management softwa
 <p align="center">
 <b>Open to networking, projects, and opportunities in software development and digital solutions.</b>
 </p>
+
+<!-- FOOTER WAVE -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:22D3EE,100:8B5CF6"/>
