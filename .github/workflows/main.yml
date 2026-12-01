@@ -21,6 +21,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - uses: actions/checkout@v4
+
+      # Generates the stats, languages and streak cards
+      - run: python3 .github/scripts/cards.py dist
+        env:
+          GH_TOKEN: ${{ secrets.SNAKE_TOKEN }}
+
       # Generates the snake contribution graphs
       - uses: Platane/snk@v3
         with:
