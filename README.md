@@ -8,7 +8,7 @@
 <!-- ANIMATED TYPING TEXT SHOWING MAIN TECHNOLOGIES AND ROLES -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+%7C+Computer+Engineer+(UNIFEI);Go+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+Python;Applied+AI+(RAG+%2B+LLM+%2B+Prompt+Engineering);PostgreSQL+%E2%80%A2+MongoDB+%E2%80%A2+Docker"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+%7C+Computer+Engineer+(UNIFEI);Go+%E2%80%A2+React+%E2%80%A2+Angular+%E2%80%A2+Node.js+%E2%80%A2+Python;Applied+AI+(RAG+%2B+LLM+%2B+Prompt+Engineering);PostgreSQL+%E2%80%A2+Supabase+%E2%80%A2+Docker"
   />
 </p>
 
@@ -22,12 +22,24 @@
 
 ## 👨‍💻 About Me
 
-**Computer Engineer** (UNIFEI) and Mechatronics Technician (ETEP), working as a **Full Stack Web Developer** at **Gecko Marketing**.
+**Computer Engineer** building web products from server to interface, focused on performance, data and applied AI. 📍 São José dos Campos/SP, Brazil.
 
-- 💼 I build and maintain digital ecosystems: WordPress/Elementor CMS, server infrastructure, **Google Tag Manager** tracking and customer service chatbots.
-- 🐹 Currently building a back-end app with **Go, PostgreSQL and Docker** to go deeper into containerization and data modeling.
+- 💼 **Full Stack Web Developer** at **Agência Gecko Digital** since 2024: digital ecosystems for clients with WordPress/Elementor, server infrastructure, **Google Tag Manager** tracking and chatbots.
+- 🐹 Building a back-end with **Go, PostgreSQL and Docker** to go deeper into containerization and data modeling.
 - 🤖 My thesis was a **healthcare chatbot with RAG + LLM** grounded in official sources, and I keep studying **RAG, fine-tuning and prompt engineering**.
-- 🚀 Former developer and project manager at the junior companies **UP** and **ATLAS**, from requirements to delivered software.
+- 📈 **2+ years** as a professional full stack dev, **20+ projects** built and **10+ technologies** in daily use.
+- 🌎 Portuguese (native) • English (C1 Advanced, EF SET)
+
+<br>
+
+## 💼 Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **Full Stack Web Developer** | Agência Gecko Digital · São José dos Campos/SP | 2024 – present |
+| **IT Director → Marketing Manager** | Atlas Soluções em Tecnologia (Junior Enterprise) · UNIFEI | 2016 – 2019 |
+| **IT Associate** | UP Consultoria Jr. (Junior Enterprise) · UNIFEI | 2016 |
+| **Laboratory Technician** (internship) | PowerBlade I.T Solution · São José dos Campos/SP | 2015 |
 
 <br>
 
@@ -50,9 +62,11 @@
 <td align="center">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" title="React"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="45" title="Angular"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" title="TypeScript"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" title="JavaScript"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="45" title="Tailwind CSS"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="45" title="Vite"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" title="HTML5"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" title="CSS3"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45" title="Bootstrap"/>
@@ -73,6 +87,7 @@
 <td align="center">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" title="PostgreSQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" width="45" title="Supabase"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45" title="MongoDB"/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="45" title="Power BI"/>
 
@@ -98,7 +113,11 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" title="Docker"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" title="Git"/>
 <img src="https://cdn.simpleicons.org/github" width="45" title="GitHub"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="45" title="GitHub Actions"/>
 <img src="https://cdn.simpleicons.org/vercel" width="45" title="Vercel"/>
+<img src="https://cdn.simpleicons.org/turborepo" width="45" title="Turborepo"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" width="45" title="Vitest"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="45" title="Playwright"/>
 <img src="https://cdn.simpleicons.org/googletagmanager" width="45" title="Google Tag Manager"/>
 <img src="https://cdn.simpleicons.org/trello" width="45" title="Trello"/>
 
@@ -131,7 +150,7 @@
 
 <b>🤖 <a href="https://github.com/lukinhapdm/rag-llm-chatbot-saude">RAG Chatbot — Healthcare (Thesis)</a></b>
 
-<sub>Python • Google Gemini • LLM • RAG • Prompt Engineering</sub>
+<sub>Python • Google Gemini • LLM • RAG • Prompt Engineering • Jupyter</sub>
 
 <br>
 
@@ -169,6 +188,34 @@ Back-end application built to deepen my knowledge of containerization and data m
 
 <td align="center" width="50%">
 
+<b>📅 <a href="https://github.com/lukinhapdm/agendei-react-angular">Agendei — Online Booking</a></b> · <a href="https://agendei-react-angular.vercel.app">live demo</a>
+
+<sub>React • Angular • TypeScript • Supabase • PostgreSQL • Turborepo</sub>
+
+<br>
+
+Booking platform for small businesses. A single Supabase back-end with two front-ends: a React customer app and an Angular owner dashboard, with free slots computed in the database, magic-link login, RLS and a real-time agenda.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center" width="50%">
+
+<b>💼 Professional Work — Gecko</b> · <a href="https://glasagencia.com.br/">Glas Agência</a>
+
+<sub>WordPress • Elementor • Google Tag Manager</sub>
+
+<br>
+
+Client websites and digital ecosystems with WordPress, infrastructure and GTM tracking, like the one-page site for Glas Agência.
+
+</td>
+
+<td align="center" width="50%">
+
 <b>🛒 Sales Software — Buffet Gut’s</b>
 
 <sub>Python • Graphical User Interface • Sales Management</sub>
@@ -186,6 +233,14 @@ Development of the graphical interface in Python for the sales management softwa
 <p align="center">
   <a href="https://lucasmagalhaes-dev.vercel.app/projects"><b>→ See all projects on my portfolio</b></a>
 </p>
+
+<br>
+
+## 🎓 Education & Certifications
+
+- 🎓 **B.Eng. Computer Engineering** — UNIFEI (Itabira campus), 4,000+ hours of training
+- 🔧 **Mechatronics Technician** — ETEP · 🏆 *Best Mechatronics Project* (Arduino-controlled electro-hydraulic therapeutic bed)
+- 📜 EF SET English Certificate (C1 Advanced) • Python Fundamentals 1 & 2 • Alura Front-End Immersion • White Belt Six Sigma
 
 <br>
 
