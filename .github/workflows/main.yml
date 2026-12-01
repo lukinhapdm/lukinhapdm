@@ -1,4 +1,3 @@
-YAML
 # Name of the workflow displayed in the GitHub Actions tab
 name: Generate Snake
 
