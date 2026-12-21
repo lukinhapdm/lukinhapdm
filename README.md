@@ -275,10 +275,6 @@ Development of the graphical interface in Python for the sales management softwa
     <img src="https://img.shields.io/badge/Portfolio-0A0A0F?style=for-the-badge&logo=vercel&logoColor=22D3EE"/>
   </a>
 
-  <a href="mailto:lucaspintodemagalhaes@hotmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
   <a href="https://huggingface.co/lukinhapdm">
     <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
   </a>
